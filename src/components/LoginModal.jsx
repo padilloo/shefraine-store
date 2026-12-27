@@ -35,7 +35,7 @@ export default function LoginModal({ isOpen, onClose, userEmail, onLogin, onLogo
           </div>
         ) : (
           <form onSubmit={handleSubmit}>
-            <h3 style={{ fontSize: '1.4rem', marginBottom: '0.4rem' }}>Masuk ke SHEFRAINE</h3>
+            <h3 style={{ fontSize: '1.4rem', marginBottom: '0.4rem' }}>Masuk ke SYLVOIR</h3>
             <p style={{ color: 'var(--espresso-muted)', fontSize: '0.88rem' }}>
               Masukkan alamat email Anda untuk menyimpan transaksi pesanan ke database.
             </p>

@@ -122,7 +122,7 @@ export default function App() {
       return;
     }
 
-    alert('Pesanan SHEFRAINE berhasil tercatat di database!');
+    alert('Pesanan SYLVOIR berhasil tercatat di database!');
     setCartItems([]);
     setIsCartOpen(false);
   };
@@ -146,7 +146,7 @@ export default function App() {
       <main className="container">
         <HeroCarousel
           onExploreClick={() =>
-            document.getElementById('katalog-shefraine')?.scrollIntoView({ behavior: 'smooth' })
+            document.getElementById('katalog-sylvoir')?.scrollIntoView({ behavior: 'smooth' })
           }
         />
 
@@ -161,7 +161,7 @@ export default function App() {
 
         {loading ? (
           <div style={{ textAlign: 'center', padding: '4rem', color: 'var(--espresso-muted)' }}>
-            Memuat koleksi SHEFRAINE...
+            Memuat koleksi SYLVOIR...
           </div>
         ) : displayedProducts.length === 0 ? (
           <div style={{ textAlign: 'center', padding: '4rem', color: 'var(--espresso-muted)' }}>

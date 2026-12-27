@@ -22,7 +22,7 @@
   ];
 
   return (
-    <div className="filter-toolbar" id="katalog-shefraine">
+    <div className="filter-toolbar" id="katalog-sylvoir">
       <div className="tab-group">
         {genders.map((g) => (
           <button

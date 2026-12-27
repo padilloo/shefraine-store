@@ -9,10 +9,10 @@
   userEmail,
 }) {
   return (
-    <header className="shefraine-nav">
+    <header className="sylvoir-nav">
       <div className="brand-wrap">
         <div className="brand-monogram">S</div>
-        <h1 className="brand-name">SHEFRAINE</h1>
+        <h1 className="brand-name">SYLVOIR</h1>
       </div>
 
       <div className="nav-actions">
